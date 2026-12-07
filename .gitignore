@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset original: se descarga de Kaggle (ver README)
+data/raw/
